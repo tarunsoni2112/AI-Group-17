@@ -124,3 +124,24 @@ analytics.addDestinationMiddleware('Integration Name', function(payload, next) {
 - [Analytics.js Middleware](https://segment.com/docs/connections/sources/catalog/libraries/website/javascript/middleware/)
 
 For detailed information on creating custom integrations and using middleware, refer to the [Segment Documentation](https://segment.com/docs/connections/sources/catalog/libraries/website/javascript/). 
+
+---
+
+## Instahyre Console Auto-Apply Script
+
+This repository also includes a small JavaScript console helper that you can paste into the Instahyre job modal page to click the **Apply** button automatically and move through jobs. Use it responsibly and ensure it complies with Instahyre's Terms of Service.
+
+**File:** `instahyre_auto_apply.js`
+
+**Usage (DevTools Console):**
+
+1. Open the Instahyre job modal where the **Apply** button appears.
+2. Open DevTools → Console.
+3. Paste the contents of `instahyre_auto_apply.js` and press Enter.
+4. The script will observe the page and click **Apply** when detected.
+
+**Stop the script:**
+
+```javascript
+window.InstahyreAutoApply.stop();
+```
